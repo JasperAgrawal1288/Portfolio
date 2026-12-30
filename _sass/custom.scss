@@ -144,7 +144,7 @@ footer {
 
 .project-gallery {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 20px;
   padding: 20px;
   margin: 0 auto;
@@ -155,13 +155,12 @@ footer {
   overflow: hidden;
   text-align: center;
   transition: transform 0.3s ease;
-  max-width: 250px; 
-  max-height: 300px; 
+  max-width: 280px;
 }
 
 .gallery-item img {
   width: 100%;
-  height: 85%;
+  height: 220px;
   display: block;
   object-fit: cover;
   object-position: center;
@@ -174,6 +173,16 @@ footer {
   margin: 13px 0;
   font-size: .9rem;
   color: $text-color;
+}
+
+.gallery-item .gallery-title {
+  margin-bottom: 6px;
+  font-weight: 700;
+}
+
+.gallery-item .gallery-summary {
+  margin-top: 0;
+  font-size: .85rem;
 }
 
 .gallery-item a {

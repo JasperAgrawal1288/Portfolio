@@ -1,7 +1,8 @@
 ---
 layout: project
-title: Seal and Serpent Decarbonization 
-description: Design a mechanism to lift a maximised weight to a maximised hight 
+title: "Decarbonizing Heating in a Historic 23-Bedroom House"
+description: "Compared insulation, ground source heat pumps and solar using a heat loss model and Xendee."
+order: 3
 technologies: [LaTeX, Design]
 image: /assets/images/5052fig1.png
 show_image: false

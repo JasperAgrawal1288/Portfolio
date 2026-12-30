@@ -1,7 +1,8 @@
 ---
 layout: project
-title: Engineering Smart Cities
-description: Class project with Graphs
+title: "Flood Modeling of Moore Dam in HEC-HMS"
+description: "Modeled 10-, 50- and 100-year storms in HEC-HMS and optimized dam releases in Julia. "
+order: 1
 technologies: [MATLAB, python]
 image: /assets/images/4800fig1.png
 show_image: false

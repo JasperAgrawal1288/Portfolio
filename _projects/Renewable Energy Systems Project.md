@@ -1,7 +1,8 @@
 ---
 layout: project
-title: Renewable Energy Systems
-description: Class Final Report
+title: "Pumped Storage Hydropower and Solar for a Drought-Prone Town"
+description: "Designed a 5 MW solar farm with pumped water storage for East Porterville, CA."
+order: 2
 image: /assets/images/4210fig1.jpg
 show_image: false
 

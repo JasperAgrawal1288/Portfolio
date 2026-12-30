@@ -1,7 +1,8 @@
 ---
 layout: project
-title: Applied Modeling and Simulation 
-description: Just a spaceship that I designed
+title: "Modeling Cap-and-Trade on the New York Power Grid"
+description: "Simulated nine carbon cap scenarios for 2025-2034 with a two-zone grid model."
+order: 4
 image: /assets/images/4880fig1.png
 show_image: false
 ---

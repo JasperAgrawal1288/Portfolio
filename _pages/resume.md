@@ -13,14 +13,17 @@ permalink: /resume/
 [Download my Resume]({{ "/assets/resume.pdf" | relative_url }}) in PDF format.
 
 
-**Email:** [ja627@cornell.edu](mailto:ja627@cornell.edu) | | | **Phone:** +607 262 6930 
+**Email:** [ja627@cornell.edu](mailto:ja627@cornell.edu) | | | **Phone:** +1 607 262 6930 | | | [LinkedIn](https://www.linkedin.com/in/jasperagrawal/)
 
 <div style="height: 32px;"></div>
 
 #### Education
 - **Cornell University**  
   *Bachelor of Science in Environmental Engineering*  
-   Graduation: May, 2027
+  College of Agriculture and Life Sciences  
+  Anticipated graduation: May, 2027
+  - Coursework: Watershed Engineering, Fluid Mechanics, Environmental Systems Analysis, Applied Modeling and Simulation, and Renewable Energy Systems
+  - Course project: Modeled Moore Dam floods in HEC-HMS with a team of 3 and optimized dam releases in Julia 
 
 - **Ithaca High School**  
   *High School Diploma*  
@@ -29,56 +32,54 @@ permalink: /resume/
 ---
 
 #### Skills
-- **Software & Programming:** $$ \LaTeX $$, Autodesk Fusion 360, FIJI, GEE/GIS, HEC-HMS, Python, MATLAB, R, Julia 
-- **General:** Environmental Modling, Technical writing, Water sampling
+- **Software & Tools:** HEC-HMS, Google Earth Engine (GIS), Python, MATLAB, R, Julia, Autodesk Fusion 360, Inventor, FIJI, $$ \LaTeX $$
+- **Technical & Analytical:** Water sampling and measurement, Systems modeling, Environmental modeling, Technical writing
 
 ---
 
 #### Work Experience
-- **Environemntal Intern**  
-  *Labella Associates*  
-  - Wrote phase I environmental site assessment reports, did site visits and prepared auxiliary data for reports.
+- **Environmental Intern**  
+  *LaBella Associates, Rochester, NY*  
+  June 2026 – Aug 2026
   - Sampled groundwater and soil vapor, monitored well construction and injection.
-  - Implemented contamination mitigation systems like SSDS for radon and VOC mitigation.
-- **Summer Researcher**  
-  *Rob Lab at Cornell University*  
-  - Developed a simple PIV system that bypasses the need for a bright-light source by utilizing buoyant particles
-floating on the water surface by taking advantage of the water’s surface as the imageable plane.
-  - Tested the bounds of water surface PIV to better understand where it deviates from traditional 2D PIV
-using experimental buoyant particles to image flow generated with a programmed actuator to maintain
-consistent kinematics.
+  - Wrote Phase I environmental site assessment reports, did site visits, and prepared auxiliary data for reports.
+  - Worked with mitigation systems for radon and VOCs, such as sub-slab depressurization systems (SSDS).
+- **Undergraduate Researcher**  
+  *Roh Lab, Cornell University, Ithaca, NY*  
+  June 2025 – Aug 2025
+  - Developed a simple particle image velocimetry (PIV) system that measures water-surface flow with buoyant particles, without the need for a bright-light source.
+  - Tested the bounds of water-surface PIV to find where it deviates from traditional 2D PIV, with a programmed actuator to keep the flow consistent.
 - **Design Team Lead**  
-  *Cornell University Sustainable Design*  
-  - Collaborated with 25 engineering and life science students to design, prototype, and calibrate environmental
-sensors for an aquaponic system deployed in Chile.
-  - Directed an engineering team of 8 developing environmental sensor systems while coordinating task delega
-tion, mentorship, and efficient hardware–software integration.
-
+  *Cornell University Sustainable Design, Ithaca, NY*  
+  Oct 2023 – Sept 2024
+  - Collaborated with 25 engineering and life science students to design, prototype, and calibrate environmental sensors for an aquaponic system deployed in Chile.
+  - Directed an engineering team of 8 developing environmental sensor systems while coordinating task delegation, mentorship, and efficient hardware–software integration.
 - **Lead Wilderness Instructor**  
   *Primitive Pursuits*
   -  Organized lessons and activities focused on plant identification, wilderness fire making and other skills for groups of 20 kids. 
-  - Leading a group of wilderness instructors planning and executing successful leasons while maintaining coordination and balance in the field.  
+  - Leading a group of wilderness instructors planning and executing successful lessons while maintaining coordination and balance in the field.  
 
 ---
 
 #### Achievements & Certifications
-- **Atta Award**, Labella Associates, 2026  
+- **Atta Award**, LaBella Associates, 2026  
   *for my dedication and ability to learn*
-- **40 hour HAZWOPER**, OSHA, 2026  
-- **EHS 2397 - Laser Safety**, Cornell University, 2025  
+- **40 hour HAZWOPER**, OSHA, July 2026  
+- **EHS 2397 - Laser Safety**, Cornell University, July 2025  
 
 ---
 
-#### Extracurricular Activities
+#### Leadership Experience
 
-- **President of the Seal and Serpent Society**  
-  -  Lead the active society managing a $500,000 annual budjet coordinating with the 8 chairs to ensure smooth
-operation.
-  - Coordinated with the board organizing events like Homecoming, Reunion and a $2.2 million renovation.  
-- **Outdoor Odyssey Guide**   
-  *Cornell Outdoor Education*
-  - Planned, organized, and led a 9-day backpacking trip in the Adirondack Mountains for a group of six
-incoming students, fostering teamwork, resilience, and a positive group environment
+- **Society President**  
+  *Seal & Serpent Society, Ithaca, NY*  
+  Jan 2026 – Present
+  - Lead the active society managing a $500,000 annual budget coordinating with the 8 chairs to ensure smooth operation.
+  - Coordinated with the board organizing events like Homecoming, Reunion and a $2.2 million renovation.
+- **Outdoor Odyssey Guide**  
+  *Cornell Outdoor Education, Ithaca, NY*  
+  Oct 2024 – Oct 2025
+  - Planned, organized, and led a 9-day backpacking trip in the Adirondack Mountains for a group of six incoming students, fostering teamwork, resilience, and a positive group environment.
 
 ---
 
